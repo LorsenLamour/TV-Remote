@@ -1,0 +1,127 @@
+.background {
+    width: 411px;
+    height: 907px;
+    flex-shrink: 0;
+    border-radius: 207px;
+    background: #333;
+}
+
+.subtitle{
+    width: 200px;
+    height: 1px;
+    flex-shrink: 0;
+    
+}
+.buttonColor{
+    background-color: red;
+    color: rgb(255, 255, 255);
+}
+.power {
+    padding-top: 80px;
+    height: 75px;
+    flex-shrink: 0;
+}
+
+.textReturn{
+    color: rgb(255, 255, 255);
+    margin: -20px;
+}
+.exit {
+    width: 700px;
+    flex-shrink: 0;
+    height: 58px;
+}
+
+/* .volume{
+
+    width: 100px;
+    height: 51px;
+    flex-shrink: 0;
+
+}
+
+.volume{
+    width: 100px;
+    height: 51px;
+    flex-shrink: 0;
+} */
+
+.volume {
+    margin-top: 25px;
+    margin-right: 7px;
+    width: 100px;
+    height: 51px;
+    flex-shrink: 0;
+    float: right;
+    padding: 15px;
+
+}
+
+.rewindup,
+.rewinddown {
+    flex-shrink: 0;
+    width: 50px;
+    padding-left: 70px;
+
+
+}
+
+.rewindup {
+    padding-top: 20px;
+    padding-left: 120px;
+
+
+
+}
+
+.rewinddown {}
+
+.pausePlay {
+
+    width: 400px;
+    margin-left: -55px;
+    margin-right: -55px;
+    margin-top: -120px;
+}
+
+.arrowNext,
+.arrowBack {
+    flex-shrink: 0;
+    position: absolute;
+    top: 82%;
+    transform: translateY(-50%);
+}
+
+.arrowNext {
+    padding-bottom: 100px;
+    padding-left: 230px;
+}
+
+/* Flèche de gauche */
+.arrowBack {
+    padding-bottom: 100px;
+    padding-right: -230px;
+
+}
+
+.center {
+    margin-top: 150px;
+    margin-left: 60px;
+    width: 288px;
+    height: 293px;
+    flex-shrink: 0;
+    border-radius: 293px;
+    background: #0D0C0C;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+
+}
+
+.miniCenter {}
+
+.return {
+    width: 662px;
+    margin-top: 22px;
+    flex-shrink: 0;
+
+
+}
