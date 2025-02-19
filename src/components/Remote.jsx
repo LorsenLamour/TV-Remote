@@ -1,14 +1,14 @@
 import React from "react";
-import '../components/Remote.css';
-
+import '../css/Remote.css';
+import { useTranslation } from 'react-i18next';
 
 
 function Remote() {
+        const { t } = useTranslation();
+
 
     return (
-        <div>
-
-            <h1>Bonjour cher ami</h1>
+        <div className="container">
 
             <div className="background">
 
@@ -35,7 +35,7 @@ function Remote() {
                 </div>
 
                 <div className="subtitle" id="subtitle">
-                    <button className="buttonColor" type="button">Subtitles</button>
+                    <button className="buttonColor" type="button">{t('translation.subtitles')}</button>
                 </div>
 
                 <div className="exit" id="exit">
@@ -57,7 +57,7 @@ function Remote() {
                             </filter>
                         </defs>
                     </svg>
-                    <h3 className="textReturn">Exit</h3>
+                    <h3 className="textReturn">{t('translation.exit')}</h3>
 
                 </div>
 
@@ -256,7 +256,7 @@ function Remote() {
                         </defs>
                     </svg>
 
-                    <h3 className="textReturn">Return</h3>
+                    <h3 className="textReturn">{t('translation.return')}</h3>
 
                 </div>
 

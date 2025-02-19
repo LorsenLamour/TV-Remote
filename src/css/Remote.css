@@ -1,3 +1,9 @@
+.container{
+  margin-top: 100px;
+  
+}
+
+
 .background {
   width: 411px;
   height: 907px;
@@ -113,12 +119,12 @@
 
 @media (max-width: 480px) {
     .arrowBack {
-        top: 690px;
-        left: 150px;
+        top: 620px;
+        left: 140px;
       }
     
       .arrowNext {
-        top: 690px;
+        top: 620px;
         right: 120px;
       }
 }
@@ -126,10 +132,12 @@
 @media (min-width: 512px) {
     .arrowBack {
         transform: translateX(15px);
+        transform: translateY(-40px);
       }
     
       .arrowNext {
         transform: translateX(-10px);
+        transform: translateY(-40px);
       }
 }
 
