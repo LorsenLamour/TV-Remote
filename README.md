@@ -5,8 +5,16 @@ Noms de l'équipe : Lorsen Lamour et Rachel Silencieux
 Tous les deux, nous avons travaillé dans la branche main, tout en faisant des tâches différentes.
 
 Dans le dossier Maquettes : Les différentes versions de notre manette (sans couleur, avec couleur, rendu final)
+
 Dans le dossier public : Il contient le dossier 'locales' avec les traductions (fr, en et lat)
-Dans le dossier src : Il contient le dossier 'components' avec toutes les composantes de notre manette. De plus, il contient aussi le fichier de configuration 'i18n.js'. Enfin, il contient le dossier 'css' avec les fichiers 'css' de nos composantes.
+
+
+Dans le dossier src : Il contient le dossier 'components' avec toutes les composantes de notre manette. 
+
+De plus, il contient aussi le fichier de configuration 'i18n.js'. 
+
+Enfin, il contient le dossier 'css' avec les fichiers 'css' de nos composantes.
+
 
 Nos tâches :
 
