@@ -10,13 +10,13 @@ Lorsen :
 PARTIE MAQUETTE :
 -----------------
 
-Dans Figma, nous avons conçu la première version de notre manette et placé les boutons en fonction de leur importance.
+Dans Figma, nous avons conçu la première version de notre manette et placé plusieurs affordances (les boutons) en fonction de leur importance.
 
-Nous avons positionné le bouton "Power" en haut de la manette, car il est le signifiant le plus important. Il a une taille moyenne afin que l’utilisateur comprenne facilement son fonctionnement. De même, le bouton "Subtitles", deuxième signifiant le plus important, permet à l’utilisateur de changer la langue selon sa préférence.
+Nous avons positionné le bouton "Power" en haut de la manette, car il est le signifiant le plus important. Il a une taille moyenne afin que l’utilisateur comprenne facilement son fonctionnement. Ce dernier, retourne un feedback : allumer ou éteindre l'appareil. De même, le bouton "Subtitles", deuxième signifiant le plus important, permet à l’utilisateur de changer la langue selon sa préférence.
 
 À droite, nous avons placé le bouton "Exit", qui permet de revenir à la page d’accueil. Juste en dessous, les boutons de réglage du volume ont été disposés côte à côte, car ils remplissent des fonctions similaires.
 
-Au centre de la manette, nous avons un grand signifiant qui permet à l’utilisateur de naviguer, avec, en son milieu, le bouton "Play/Pause" servant à démarrer ou arrêter la vidéo.
+Au centre de la manette, nous avons un mapping qui permet à l’utilisateur de naviguer à travers l'écran, avec, en son milieu, le bouton "Play/Pause" servant à démarrer ou arrêter la vidéo.
 
 Enfin, le bouton "Return", qui permet de rejouer la vidéo, est accompagné des boutons "Avancer" et "Reculer", facilitant ainsi la manipulation du contenu vidéo.
 
