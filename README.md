@@ -2,6 +2,11 @@ Noms de l'équipe : Lorsen Lamour et Rachel Silencieux
 
                                               Rapport Laboratoire 1
 
+Tous les deux, nous avons travaillé dans la branche main, tout en faisant des tâches différentes.
+
+Dans le dossier Maquettes : Les différentes versions de notre manette (sans couleur, avec couleur, rendu final)
+Dans le dossier public : Il contient le dossier 'locales' avec les traductions (fr, en et lat)
+Dans le dossier src : Il contient le dossier 'components' avec toutes les composantes de notre manette. De plus, il contient aussi le fichier de configuration 'i18n.js'. Enfin, il contient le dossier 'css' avec les fichiers 'css' de nos composantes.
 
 Nos tâches :
 
@@ -25,6 +30,8 @@ PARTIE VISUEL STUDIO CODE :
 ---------------------------
 
 À partir de Figma, j'ai exporté tous les SVG pour les intégrer dans l'éditeur de code. Après avoir terminé l'importation, je les ai placés correctement dans le projet et appliqué les couleurs correspondant à la maquette.
+
+Autrement dit, j'ai transformé notre manette réalisée avec Figma en code tout en exportant dans React leurs SVG. De plus, j'ai mis chaque bouton et chaque section dans des balises 'div' qui contiennent des 'className' pour le CSS. Les 'className' portent le nom de chaque fonctionnement des boutons. Aussi, j'ai ajouté des 'id', des CSS pour que ceux-là soit identiques à la manette. Enfin, j'ai ajouté les fonctions dans chaque composant de la manette afin de pouvoir contrôler les vidéos.
 
                         --------------------------------------------------------------------
 
@@ -78,6 +85,22 @@ TÉLÉCOMMANDE ( avec un peu de modification ) AVEC LES 3 LANGUES :
 
 
 
+                          ---------------------------------------------------------------
+
+ÉTAPES D'INSTALLATION
+---------------------
+
+1) Créer un dossier où on va mettre notre projet
+2) Dans le terminal VSCode, on effectue la commande suivante : git clone [url de notre repo].git
+3) On effectue la commande suivante : 'cd [vers le repo de notre projet]'
+4) On effectue la commande pour installer le framework REACT/VITE suivate : npm create vite@latest --template react
+5) On effectue la commande suivante : npm install (pour télécharger toutes les dépensenses qui vont avec REACT)
+6) Pour télécharger le i18n, on effectue la commande suivante : npm install react-i18next i18next --save
+7) Pour installer la librairie pour détecter la langue, on effectue la commande suivante : npm install i18next-http-backend i18next-browser-languagedetector --save
+8) Finalement, dans un fichier nommé i18n.js, on a mis la configuration i18n pour détecter les trois langues qu'on a choisi : Français, Anglais et Latin.
+
+
+                      
 
 
 
