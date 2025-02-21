@@ -67,6 +67,16 @@ APRÈS
 
 
 
+TÉLÉCOMMANDE ( avec un peu de modification ) AVEC LES 3 LANGUES :
+-----------------------------------------------------------------
+
+![Capture d’écran 2025-02-19 185624](https://github.com/user-attachments/assets/0303b389-649d-480a-9180-02e420ed6732)
+
+![Capture d’écran 2025-02-19 185624](https://github.com/user-attachments/assets/f519e0e7-aef4-4231-be59-5a1de86421bf)
+
+![Capture d’écran 2025-02-19 185549](https://github.com/user-attachments/assets/8c9a1ee7-1e2a-4699-a97a-e64d560ae63f)
+
+
 
 
 
