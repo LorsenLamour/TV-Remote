@@ -1,8 +1,82 @@
-# React + Vite
+Noms de l'équipe : Lorsen Lamour et Rachel Silencieux
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+                                              Rapport Laboratoire 1
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Nos tâches :
+
+Lorsen : 
+
+PARTIE MAQUETTE :
+-----------------
+
+Dans Figma, nous avons conçu la première version de notre manette et placé les boutons en fonction de leur importance.
+
+Nous avons positionné le bouton "Power" en haut de la manette, car il est le signifiant le plus important. Il a une taille moyenne afin que l’utilisateur comprenne facilement son fonctionnement. De même, le bouton "Subtitles", deuxième signifiant le plus important, permet à l’utilisateur de changer la langue selon sa préférence.
+
+À droite, nous avons placé le bouton "Exit", qui permet de revenir à la page d’accueil. Juste en dessous, les boutons de réglage du volume ont été disposés côte à côte, car ils remplissent des fonctions similaires.
+
+Au centre de la manette, nous avons un grand signifiant qui permet à l’utilisateur de naviguer, avec, en son milieu, le bouton "Play/Pause" servant à démarrer ou arrêter la vidéo.
+
+Enfin, le bouton "Return", qui permet de rejouer la vidéo, est accompagné des boutons "Avancer" et "Reculer", facilitant ainsi la manipulation du contenu vidéo.
+
+
+PARTIE VISUEL STUDIO CODE :
+---------------------------
+
+À partir de Figma, j'ai exporté tous les SVG pour les intégrer dans l'éditeur de code. Après avoir terminé l'importation, je les ai placés correctement dans le projet et appliqué les couleurs correspondant à la maquette.
+
+                        --------------------------------------------------------------------
+
+Rachel :
+
+PARTIE MAQUETTE :
+-----------------
+
+À partir du brouillon de notre maquette, j’ai ajouté des couleurs pour améliorer l’expérience utilisateur et faciliter l’identification des boutons.
+
+Le bouton "Power" est en rouge, une couleur couramment utilisée sur les télécommandes. Le rouge attire naturellement l’attention, ce qui permet aux utilisateurs de le repérer facilement pour allumer ou éteindre l’appareil. Le bouton "Subtitles" est également en rouge, car il est essentiel pour modifier la langue des sous-titres et doit être bien visible.
+
+Le bouton "Exit" est en gris, une couleur neutre qui reflète sa fonction discrète : quitter la vidéo pour revenir à l’écran d’accueil sans interrompre complètement l’utilisation de la télécommande.
+
+Les boutons "Augmenter" et "Diminuer" sont en violet, car ils appartiennent à la même catégorie (contrôle du son). Toutefois, leurs fonctions sont opposées. Le bouton "Mute", qui coupe totalement le son, est en mauve, une couleur différente pour indiquer qu’il ne s’agit pas d’un simple réglage du volume, mais d’une action distincte.
+
+Pour les boutons centraux, dont les flèches directionnelles et le bouton Play/Pause, j’ai choisi de ne pas utiliser de couleur particulière afin de ne pas surcharger visuellement la télécommande. Toutefois, le bouton Play/Pause est assorti aux flèches pour assurer une cohérence esthétique.
+
+Enfin, les boutons de navigation dans la vidéo ont des couleurs adaptées à leurs fonctions :
+
+Le bouton "Return" est en violet, car il permet de revenir en arrière sans interrompre la session.
+Les boutons "Avancer" et "Reculer" sont en gris foncé, car ils remplissent une fonction similaire (naviguer dans la vidéo), mais avec des actions opposées.
+
+PARTIE VISUEL STUDIO CODE :
+---------------------------
+
+J'ai implémenté i18n pour ajouter la prise en charge de trois langues : Français, Anglais et Latin. En plus du Header, j'ai ajouté un bouton permettant à l'utilisateur de changer la langue selon ses préférences.
+
+-------------------------------------------------------------------------------------------------------------------------
+
+AVANT
+
+
+![Premier_Maquette](https://github.com/user-attachments/assets/8590875b-83c5-4086-8f0c-0ed3057f9ba6)
+
+
+APRÈS
+
+![RemoteAvecCouleur](https://github.com/user-attachments/assets/c21514ce-6fef-4ccc-80fc-fa6f7ad90af3)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                        
+
