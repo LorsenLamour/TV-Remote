@@ -10,7 +10,7 @@ Lorsen :
 PARTIE MAQUETTE :
 -----------------
 
-Dans Figma, nous avons conçu la première version de notre manette et placé plusieurs affordances (les boutons) en fonction de leur importance.
+Dans Figma, nous avons conçu la première version de notre manette et placé plusieurs affordances (boutons) en fonction de leur importance.
 
 Nous avons positionné le bouton "Power" en haut de la manette, car il est le signifiant le plus important. Il a une taille moyenne afin que l’utilisateur comprenne facilement son fonctionnement. Ce dernier, retourne un feedback : allumer ou éteindre l'appareil. De même, le bouton "Subtitles", deuxième signifiant le plus important, permet à l’utilisateur de changer la langue selon sa préférence.
 
