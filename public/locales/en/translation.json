@@ -2,6 +2,7 @@
     "translation" : {
         "subtitles" : "Subtitles",
         "exit" : "Exit",
-        "return" : "Return"
+        "return" : "Return",
+        "translate" : "Translate"
     }
 }

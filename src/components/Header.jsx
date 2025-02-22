@@ -6,34 +6,25 @@ import '../css/header.css';
 const Header = () => {
     const { t, i18n } = useTranslation();
     const [language, setLanguage] = useState('en');
-    const [title, setTitle] = useState('Translate');
 
     const handleChangeLanguage = () => {
         console.log('Changing language');
 
-        let newLanguage = '';
-        let newTitle = '';
-
-        if (language === 'fr' && title === 'Traduire') {
-            newLanguage = 'en';
-            newTitle = 'Translate';
-        } else if (language === 'en' && title === 'Translate') {
-            newLanguage = 'lat';
-            newTitle = 'Translate';
+        if (language === 'fr') {
+            setLanguage('en');
+        } else if (language === 'en') {
+            setLanguage('lat');
         } else {
-            newLanguage = 'fr';
-            newTitle = 'Traduire';
+            setLanguage('fr');
         }
 
-        setTitle(newTitle);
-        setLanguage(newLanguage);
         i18n.changeLanguage(language);
     };
 
 
     return (
         <div className='header'>
-            <p>{title}</p>
+            <p>{t('translation.translate')}</p>
             <button className='intro' onClick={handleChangeLanguage}>{language}</button>
         </div>
     );

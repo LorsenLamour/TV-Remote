@@ -2,6 +2,7 @@
     "translation" : {
         "subtitles" : "Sous-titres",
         "exit" : "Sortie",
-        "return" : "Retour"
+        "return" : "Retour",
+        "translate" : "Traduire"
     }
 }
