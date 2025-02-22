@@ -2,7 +2,7 @@ Noms de l'équipe : Lorsen Lamour et Rachel Silencieux
 
                                               Rapport Laboratoire 1
 
-Tous les deux, nous avons travaillé dans la branche main, tout en faisant des tâches différentes.
+Tous les deux avons travaillé dans la branche main, tout en faisant des tâches différentes.
 
 Dans le dossier Maquettes : Les différentes versions de notre manette (sans couleur, avec couleur, rendu final)
 
