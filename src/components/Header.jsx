@@ -7,10 +7,10 @@ const Header = () => {
     const { t, i18n } = useTranslation();
     const [language, setLanguage] = useState('en');
     const [title, setTitle] = useState('Translate');
-    
+
     const handleChangeLanguage = () => {
         console.log('Changing language');
-        
+
         let newLanguage = '';
         let newTitle = '';
 
@@ -29,8 +29,8 @@ const Header = () => {
         setLanguage(newLanguage);
         i18n.changeLanguage(language);
     };
-    
-    
+
+
     return (
         <div className='header'>
             <p>{title}</p>

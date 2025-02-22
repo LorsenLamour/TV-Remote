@@ -1,6 +1,6 @@
-.container{
+.container {
   margin-top: 100px;
-  
+
 }
 
 
@@ -29,9 +29,23 @@
   flex-shrink: 0;
 }
 
+.textExit {
+  color: rgb(255, 255, 255);
+  margin: 20px;
+  float: right;
+  margin-top: 10px;
+  position: absolute;
+  padding-left: 305px;
+}
+
 .textReturn {
   color: rgb(255, 255, 255);
-  margin: -20px;
+  top: 900px;
+  float: right;
+  padding-left: 270px;
+  position: absolute;
+
+
 }
 
 .exit {
@@ -62,84 +76,45 @@
 }
 
 .rewinddown {
-    position: relative; 
-    top: -120px; 
-    left: 55px;
-  }
-  
+  position: relative;
+  top: -120px;
+  left: 55px;
+}
+
 
 .pausePlay {
-  width: 400px;
-  margin-left: -55px;
-  margin-right: -55px;
-  transform: translateY(-130%);
-}
-
-.arrowBack,
-.arrowNext {
+  width: 100px;
   position: absolute;
-  bottom: 15vh;
-  width: 50px;
-  height: 50px;
+  padding-left: 90px;
+  top: 605px;
+  padding-right: 70%px;
+ 
+  
+}
+
+
+
+.arrowNext {
+  top: 620px;
+  padding-left: 290px;
+  position: absolute;
+  width: 38;
+  height: 52;
+  fill: none;
 }
 
 /* Flèche de gauche */
 .arrowBack {
-    transform: translateX(120px);
-}
+  top: 620px;
+  width: 38;
+  height: 52;
+  fill: none;
+  position: absolute;
+  padding-left: 80px;
 
-/* Flèche de droite */
-.arrowNext {
-    
-    transform: translateX(-120px);
-}
-
-.arrowNext {
-  padding-bottom: 100px;
-  padding-left: 230px;
-}
-
-/* Flèche de gauche */
-.arrowBack {
-  padding-bottom: 100px;
-  padding-right: -230px;
 }
 
 
-
-@media (max-width: 768px) {
-  .arrowBack {
-    transform: translateX(-40px);
-  }
-
-  .arrowNext {
-    transform: translateX(40px);
-  }
-}
-
-@media (max-width: 480px) {
-    .arrowBack {
-        top: 620px;
-        left: 140px;
-      }
-    
-      .arrowNext {
-        top: 620px;
-        right: 120px;
-      }
-}
-
-@media (min-width: 512px) {
-    .arrowBack {
-        transform: translateX(15px);
-        transform: translateY(-40px);
-      }
-    
-      .arrowNext {
-        transform: translateX(-10px);
-        transform: translateY(-40px);
-      }
-}
 
 .center {
   margin-top: 150px;
@@ -154,8 +129,8 @@
 
 
 
-.return {
-  width: 662px;
-  margin-top: 22px;
+.returnbtn {
+  padding-left: 190px;
   flex-shrink: 0;
+  
 }
