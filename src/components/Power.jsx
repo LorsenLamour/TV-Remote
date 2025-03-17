@@ -1,62 +1,9 @@
-import React, {useState} from "react";
+import React from "react";
 import '../css/Remote.css';
 
-// const videoList = [
-//     "https://transfertco.ca/video/DBillPrelude.mp4",
-//     "https://transfertco.ca/video/DBillSpotted.mp4",
-//     "https://transfertco.ca/video/usa23_7_02.mp4",
-//   ];
-  
+function Power({handlepower}) {
 
-function Power() {
-
-
-    const [currentSession, setCurrentSession] = useState(null);
-
-    function HandlePower() {
-        const sessionRequest = new chrome.cast.SessionRequest(chrome.cast.media.DEFAULT_MEDIA_RECEIVER_APP_ID);
-        const apiConfig = new chrome.cast.ApiConfig(sessionRequest, sessionListener, receiverListener);
-
-  
-        chrome.cast.initialize(apiConfig, onInitSuccess, onError);
-
-    }
-    
-    function sessionListener (newSession) {			
-        console.log("CurrentSession received", newSession);
-        setCurrentSession(newSession);
-    };
-
-    function receiverListener(availability) {
-        if (availability === chrome.cast.ReceiverAvailability.AVAILABLE) {
-            console.log('Un récepteur est disponible')
-        } else {
-            console.log('Aucun récepteur disponible')
-        }
-    }
-
-    // function newSession(sessionId, appId, receiver){
-    //     console.log('Chrome connecté', sessionId, appId, receiver)
-    // }
-    // function downloadVideo(videoList){
-    //     const request = new chrome.cast.media.LoadRequest(mediaInfo);
-    //     const mediaInfo = new chrome.cast.media.MediaInfo(videoList[currentVideoIndex], defaultContentType);
-    
-    //     session.downloadVideo(request)
-    //   }
-    // currentSession.downloadVideo(request, mediaSession => {
-    //     console.log('Media chargé avec succès (Promise)');
-    //     initializeMediaSession(mediaSession);
-    // }, onError);
-    
-    function onError(error){
-        console.log('Erreur lors de la connexion', error)
-    }
-    
-    function onInitSuccess(){
-        console.log('Chrome cast connecté avec succès!')
-    }
-
+ 
 
     let power;
 
@@ -79,17 +26,11 @@ function Power() {
         </defs>
     </svg>
 
-
-
-
-
-
-
-
     return (
-        <div className="power" onClick={HandlePower}>
+        <div className="power" onClick={handlepower}>
             {power}
         </div>
     )
 }
 export default Power;
+

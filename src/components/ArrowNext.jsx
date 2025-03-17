@@ -2,12 +2,8 @@ import React from "react";
 import '../css/Remote.css';
 
 
-function ArrowNext() {
 
-
-    function HandleNextBtn() {
-        console.log("nextbtn")
-    }
+function ArrowNext({handlen}) {
 
     let arrowNext = <svg width="39" height="52" viewBox="0 0 39 52" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g filter="url(#filter0_i_34_36)">
@@ -28,7 +24,7 @@ function ArrowNext() {
     </svg>
 
     return (
-        <div className="arrowNext" onClick={HandleNextBtn}>
+        <div className="arrowNext" onClick={handlen}>
             {arrowNext}
         </div>
     )

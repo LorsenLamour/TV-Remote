@@ -1,9 +1,11 @@
 import React from "react";
-import '../css/Remote.css';
+import '../css/Remote.css'
+import { utilChromeCast } from "../utils/utilsChromeCast";
 
 
 function VolumeDown() {
 
+    const { VolumeDown } = utilChromeCast();
 
     function HandleVolumeDown() {
         console.log("volumeDown")
@@ -29,7 +31,7 @@ function VolumeDown() {
 </svg>
 
     return (
-        <div className="volume" onClick={HandleVolumeDown}>
+        <div className="volume" onClick={VolumeDown}>
             {volumeDown}
         </div>
     )

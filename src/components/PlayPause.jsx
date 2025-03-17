@@ -1,12 +1,22 @@
-import React from "react";
+import React, { useState } from "react";
 import '../css/Remote.css';
-
+import { utilChromeCast } from "../utils/utilsChromeCast";
 
 function PlayPause() {
 
+    const { handlePause } = utilChromeCast();
+    const { handlePlay } = utilChromeCast();
 
-    function HandlePlayPause() {
-        console.log("PlayPause")
+    const [isPlaying, setIsPlaying] = useState(false);
+
+    const handlePlayPause = () => {
+        if(isPlaying){
+            handlePause();
+            setIsPlaying(false);
+        } else {
+            handlePlay();
+            setIsPlaying(true);
+        }
     }
 
     let playpause = <svg xmlns="http://www.w3.org/2000/svg" width="88" height="77" viewBox="0 0 88 77" fill="none">
@@ -31,7 +41,8 @@ function PlayPause() {
     </svg>
 
     return (
-        <div className="pausePlay" onClick={HandlePlayPause}>
+    
+        <div className="pausePlay" onClick={handlePlayPause}>
             {playpause}
         </div>
     )

@@ -13,10 +13,13 @@ import PlayPause from "./PlayPause";
 import RewindUp from "./RewindUp";
 import Rewinddown from "./RewindDown";
 import ReturnBtn from "./Return";
+import { utilChromeCast } from "../utils/utilsChromeCast";
+
 
 
 function Remote() {
     const { t } = useTranslation();
+    const { handlePowerBtn,ArrowBackBtn,ArrowNextBtn } = utilChromeCast();
 
 
     return (
@@ -24,7 +27,7 @@ function Remote() {
 
             <div className="background">
 
-                <Powerbutton />
+                <Powerbutton handlepower={handlePowerBtn} />
 
                 <Subtitles />
 
@@ -37,7 +40,7 @@ function Remote() {
 
                 <VolumeDown />
 
-                <ArrowNext />
+                <ArrowNext handlen = {ArrowNextBtn}/>
 
                 <div className="center">
                     <RewindUp />
@@ -46,7 +49,7 @@ function Remote() {
                     </svg>
                     <PlayPause />
                 </div>
-                <ArrowBack />
+                <ArrowBack handleb={ArrowBackBtn} />
 
                 <Rewinddown />
 

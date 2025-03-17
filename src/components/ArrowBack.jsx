@@ -2,12 +2,7 @@ import React from "react";
 import '../css/Remote.css';
 
 
-function ArrowBack() {
-
-
-    function HandleBackbtn() {
-        console.log("Backbtn")
-    }
+function ArrowBack({handleb}) {
 
     let arrowback;
     arrowback = <svg width="38" height="52" viewBox="0 0 38 52" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -29,7 +24,7 @@ function ArrowBack() {
     </svg>
 
     return (
-        <div className="arrowBack" onClick={HandleBackbtn}>
+        <div className="arrowBack" onClick={handleb}>
             {arrowback}
         </div>
     )
