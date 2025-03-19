@@ -2,12 +2,8 @@ import React from "react";
 import '../css/Remote.css';
 
 
-function Muet() {
+function Muet({mute}) {
 
-
-    function HandleMuet() {
-        console.log("muet")
-    }
 
     let muet = <svg xmlns="http://www.w3.org/2000/svg" width="108" height="59" viewBox="0 0 108 59" fill="none">
         <g filter="url(#filter0_d_64_31)">
@@ -29,7 +25,7 @@ function Muet() {
     </svg>
 
     return (
-        <div className="volume" onClick={HandleMuet}>
+        <div className="volume" onClick={mute}>
             {muet}
         </div>
     )

@@ -1,16 +1,11 @@
 import React from "react";
 import '../css/Remote.css'
-import { utilChromeCast } from "../utils/utilsChromeCast";
 
 
-function VolumeDown() {
+function VolumeDown({volumed}) {
 
-    const { VolumeDown } = utilChromeCast();
 
-    function HandleVolumeDown() {
-        console.log("volumeDown")
-    }
-
+ 
     let volumeDown= <svg xmlns="http://www.w3.org/2000/svg" width="108" height="59" viewBox="0 0 108 59" fill="none">
     <g filter="url(#filter0_d_64_30)">
         <rect x="4" width="100" height="51" rx="15" fill="#9698ED" />
@@ -31,7 +26,7 @@ function VolumeDown() {
 </svg>
 
     return (
-        <div className="volume" onClick={VolumeDown}>
+        <div className="volume" onClick={volumed} >
             {volumeDown}
         </div>
     )

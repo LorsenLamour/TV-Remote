@@ -4,6 +4,8 @@ export const utilChromeCast = () => {
     const [currentSession, setCurrentSession] = useState(null);
     const [mediaSession, setMediaSession] = useState(null);
     const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
+    const [receiverVolume, setReceiverVolume] = useState(0.5);
+    const [isPlaying, setIsPlaying] = useState(true);
 
     const videoList = [
         "https://transfertco.ca/video/DBillPrelude.mp4",
@@ -30,39 +32,41 @@ export const utilChromeCast = () => {
         setMediaSession(newSession);
     };
 
-    // À tester
-    function handlePause() {
-        if (mediaSession) {
-            mediaSession.pause(new chrome.cast.media.PauseRequest(), onSuccessMedia, onError);
+
+    function VolumeHigh() {
+        if (currentSession) {
+            const newVolume = Math.min(receiverVolume + 0.1, 1);
+            currentSession.setReceiverVolumeLevel(newVolume, () => {
+                setReceiverVolume(newVolume);
+            }, onError);
+        } else {
+            console.log('Aucune session en cours');
+        }
+    }
+    
+    function VolumeLow() {
+        if (currentSession) {
+            const newVolume = Math.max(receiverVolume - 0.1, 0);
+            currentSession.setReceiverVolumeLevel(newVolume, () => {
+                setReceiverVolume(newVolume);
+            }, onError);
         } else {
             console.log('Aucune session en cours');
         }
     }
 
-    function handlePlay() {
-        if (mediaSession) {
-            mediaSession.play(new chrome.cast.media.PlayRequest(), onSuccessMedia, onError);
+    function VolumeMute(){
+        if (currentSession) {
+            currentSession.setReceiverMuted(true, () => {
+                setReceiverVolume(0);
+            }, onError);
         } else {
             console.log('Aucune session en cours');
-        }
-    }
+        } 
 
-
-    function VolumeUp() {
-        if (mediaSession) {
-            mediaSession.setVolume(new chrome.cast.media.VolumeRequest(0.1), onSuccessMedia, onError);
-        } else {
-            console.log('Aucune session en cours');
-        }
     }
-
-    function VolumeDown() {
-        if (mediaSession) {
-            mediaSession.setVolume(new chrome.cast.media.VolumeRequest(-0.1), onSuccessMedia, onError);
-        } else {
-            console.log('Aucune session en cours');
-        }
-    }
+    
+    
     function ArrowBackBtn() {
         if (currentSession) {
             const newIndex = (currentVideoIndex - 1 + videoList.length) % videoList.length;
@@ -82,8 +86,22 @@ export const utilChromeCast = () => {
             console.log("Erreur : aucune session en cours");
         }
     }
+
+    function PlayPauseBtn() {
+        if (mediaSession){
+            if (isPlaying){
+                mediaSession.pause(null, onSuccessMedia, onError);
+            } else {
+                mediaSession.play(null, onSuccessMedia, onError);
+            }
+            setIsPlaying(!isPlaying);
+        }
+    }
+
+    // Fonctions manquantes : Exit, RewindUp, RewindDown, Return
+
     
-//
+
 
     const loadMediaToSession = () => {
         const mediaInfo = new chrome.cast.media.MediaInfo(videoList[currentVideoIndex], 'video/mp4');
@@ -120,5 +138,5 @@ export const utilChromeCast = () => {
         console.log('Media chargé et joué avec succès', media);
     }
 
-    return { handlePowerBtn, handlePause, handlePlay, VolumeDown, VolumeUp, ArrowBackBtn,ArrowNextBtn };
+    return { handlePowerBtn, VolumeHigh, VolumeLow, ArrowBackBtn,ArrowNextBtn, VolumeMute, PlayPauseBtn };
 };

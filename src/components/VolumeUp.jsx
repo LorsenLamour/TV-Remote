@@ -1,12 +1,8 @@
 import React from "react";
 import '../css/Remote.css';
-import { utilChromeCast } from "../utils/utilsChromeCast";
 
-function VolumeUp() {
+function VolumeUp({volumeu}) {
 
-
-    const { VolumeUp } = utilChromeCast();
-    
 
     let volumeUp = <svg xmlns="http://www.w3.org/2000/svg" width="108" height="59" viewBox="0 0 108 59" fill="none">
         <g filter="url(#filter0_d_64_32)">
@@ -28,7 +24,7 @@ function VolumeUp() {
     </svg>
 
     return (
-        <div className="volume" onClick={VolumeUp}>
+        <div className="volume" onClick={volumeu}>
             {volumeUp}
         </div>
     )
