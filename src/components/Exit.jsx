@@ -2,12 +2,9 @@ import React from "react";
 import '../css/Remote.css';
 
 
-function Exit() {
+function Exit({handleexit}) {
 
 
-    function HandleExit() {
-        console.log("Exit")
-    }
 
     let exit = <svg xmlns="http://www.w3.org/2000/svg" width="74" height="76" viewBox="0 0 74 76" fill="none">
         <g filter="url(#filter0_d_63_73)">
@@ -30,7 +27,7 @@ function Exit() {
 
 
     return (
-        <div className="exit" onClick={HandleExit}>
+        <div className="exit" onClick={handleexit}>
             {exit}
         </div>
     )

@@ -7,6 +7,8 @@ export const utilChromeCast = () => {
     const [receiverVolume, setReceiverVolume] = useState(0.5);
     const [isPlaying, setIsPlaying] = useState(true);
 
+    const seekValue = 11;
+
     const videoList = [
         "https://transfertco.ca/video/DBillPrelude.mp4",
         "https://transfertco.ca/video/DBillSpotted.mp4",
@@ -67,6 +69,20 @@ export const utilChromeCast = () => {
     }
     
     
+    
+    function PlayPauseBtn() {
+        if (mediaSession){
+            if (isPlaying){
+                mediaSession.pause(null, onSuccessMedia, onError);
+            } else {
+                mediaSession.play(null, onSuccessMedia, onError);
+            }
+            setIsPlaying(!isPlaying);
+        }
+    }
+    
+    // Fonctions manquantes : Exit, RewindUp, RewindDown, Return
+    
     function ArrowBackBtn() {
         if (currentSession) {
             const newIndex = (currentVideoIndex - 1 + videoList.length) % videoList.length;
@@ -87,21 +103,36 @@ export const utilChromeCast = () => {
         }
     }
 
-    function PlayPauseBtn() {
-        if (mediaSession){
-            if (isPlaying){
-                mediaSession.pause(null, onSuccessMedia, onError);
-            } else {
-                mediaSession.play(null, onSuccessMedia, onError);
-            }
-            setIsPlaying(!isPlaying);
-        }
-    }
+    // Ne fonctionne pas
+    // function ExitBtn() {
+        
+    //     const session = chrome.cast.getSession();
+    //     let messageExit = "Déconnexion réussie";
 
-    // Fonctions manquantes : Exit, RewindUp, RewindDown, Return
+    //     if(session){
+    //         session.stop(messageExit);
+    //     } else {
+    //         console.log("Erreur : aucune session en cours");
+    //     }
+    // }
 
-    
 
+    // function SeekBy(seconds){
+    //     if (mediaSession){
+    //         let request = new chrome.cast.media.SeekRequest();
+    //         request.currentTime = mediaSession.getEstimateTime() + seconds;
+    //         mediaSession.seek(request, onSuccessMedia, onError);
+    //     } else {
+    //         console.log("Erreur : aucune session en cours");
+    //     }
+    // }
+
+    // function HandleRewindDownBtn() {
+    //     SeekBy(-seekValue)
+    // }
+    // function HandleRewindUpBtn() {
+    //     SeekBy(seekValue)
+    // }
 
     const loadMediaToSession = () => {
         const mediaInfo = new chrome.cast.media.MediaInfo(videoList[currentVideoIndex], 'video/mp4');
@@ -138,5 +169,9 @@ export const utilChromeCast = () => {
         console.log('Media chargé et joué avec succès', media);
     }
 
-    return { handlePowerBtn, VolumeHigh, VolumeLow, ArrowBackBtn,ArrowNextBtn, VolumeMute, PlayPauseBtn };
+    return { 
+        handlePowerBtn, VolumeHigh, VolumeLow, 
+        ArrowBackBtn,ArrowNextBtn, VolumeMute, 
+        PlayPauseBtn
+     };
 };

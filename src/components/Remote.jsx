@@ -19,7 +19,7 @@ import { utilChromeCast } from "../utils/utilsChromeCast";
 
 function Remote() {
     const { t } = useTranslation();
-    const { handlePowerBtn, VolumeHigh, VolumeLow, ArrowBackBtn,ArrowNextBtn, VolumeMute, PlayPauseBtn} = utilChromeCast();
+    const { handlePowerBtn, VolumeHigh, VolumeLow, ArrowBackBtn,ArrowNextBtn, VolumeMute, PlayPauseBtn, ExitBtn, HandleRewindDownBtn, HandleRewindUpBtn} = utilChromeCast();
 
 
     return (
@@ -43,7 +43,7 @@ function Remote() {
                 <ArrowNext handlen = {ArrowNextBtn}/>
 
                 <div className="center">
-                    <RewindUp />
+                    <RewindUp/>
                     <svg width="131" height="136" viewBox="0 0 131 136" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <ellipse cx="65.5" cy="68" rx="65.5" ry="68" fill="#333333" />
                     </svg>
