@@ -19,7 +19,7 @@ import { utilChromeCast } from "../utils/utilsChromeCast";
 
 function Remote() {
     const { t } = useTranslation();
-    const { handlePowerBtn, VolumeHigh, VolumeLow, ArrowBackBtn,ArrowNextBtn, VolumeMute, PlayPauseBtn,HandleRewindDownBtn,HandleRewindUpBtn,ReturnBttn} = utilChromeCast();
+    const { handlePowerBtn, VolumeHigh, VolumeLow, ArrowBackBtn,ArrowNextBtn, VolumeMute, PlayPauseBtn,HandleRewindDownBtn,HandleRewindUpBtn,ReturnBttn,ExitBtn} = utilChromeCast();
 
 
     return (
@@ -31,7 +31,7 @@ function Remote() {
 
                 <Subtitles />
 
-                <Exit />
+                <Exit exitBtn={ExitBtn} />
                 <h3 className="textExit">{t('translation.exit')}</h3>
 
                 <VolumeUp volumeu={VolumeHigh}/>

@@ -107,15 +107,16 @@ export const utilChromeCast = () => {
 
     function ExitBtn() {
 
-        const session = handlePowerBtn;
-        let messageExit = "Déconnexion réussie";
-
-        if (session) {
-            session.stop(messageExit);
-        } else {
-            console.log("Erreur : aucune session en cours");
+      
+        if (mediaSession) {
+            if (isPlaying) {
+                mediaSession.stop();
+                console.log("bye bye")
+         
+            }
         }
-    }
+}
+    
     function ReturnBttn() {
 
         if (mediaSession) {
