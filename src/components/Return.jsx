@@ -2,13 +2,10 @@ import React from "react";
 import '../css/Remote.css';
 
 
-function ReturnBtn() {
+function ReturnBtn({btnret}) {
 
 
-    function HandleReturnBtn() {
-        console.log("ReturnBtn")
-    }
-
+ 
     let returnbtn;
 
     returnbtn = <svg width="90" height="79" viewBox="0 0 90 79" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -42,7 +39,7 @@ function ReturnBtn() {
     </svg>
 
     return (
-        <div className="returnbtn" onClick={HandleReturnBtn}>
+        <div className="returnbtn" onClick={btnret}>
             {returnbtn}
         </div>
     )

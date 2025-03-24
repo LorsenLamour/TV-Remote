@@ -2,7 +2,7 @@ import React from "react";
 import '../css/Remote.css';
 
 
-function Rewinddown({handlerewdown}) {
+function Rewinddown({backwardBtn}) {
 
 
     let rewinddown = <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" transform="rotate(180 24 24)">
@@ -11,7 +11,7 @@ function Rewinddown({handlerewdown}) {
     </svg>
 
     return (
-        <div className="rewinddown" onClick={handlerewdown}>
+        <div className="rewinddown" onClick={backwardBtn}>
             {rewinddown}
         </div>
     )

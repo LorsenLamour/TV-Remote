@@ -2,7 +2,7 @@ import React from "react";
 import '../css/Remote.css';
 
 
-function Exit({handleexit}) {
+function Exit({exitBtn}) {
 
 
 
@@ -30,7 +30,7 @@ function Exit({handleexit}) {
 
 
     return (
-        <div className="exit" onClick={handleexit}>
+        <div className="exit" onClick={exitBtn}>
             {exit}
         </div>
     )

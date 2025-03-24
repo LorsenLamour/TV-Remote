@@ -104,7 +104,55 @@ export const utilChromeCast = () => {
         }
     }
 
+    
+      function ExitBtn() {
+        
+          const session = handlePowerBtn;
+          let messageExit = "Déconnexion réussie";
 
+          if(session){
+              session.stop(messageExit);
+          } else {
+              console.log("Erreur : aucune session en cours");
+          }
+      }
+     function ReturnBttn(){
+
+        if(mediaSession){
+            if(isPlaying){
+                const ind = (currentVideoIndex === 0) %videoList.length;
+                setCurrentVideoIndex(ind)
+                loadMediaToSession(videoList[ind]);
+            }
+        }
+
+     }
+
+
+     function HandleRewindDownBtn() {
+        if(mediaSession){
+            if(isPlaying){
+                const isTenthVideo = (currentVideoIndex === 10);
+                const indrew = isTenthVideo % videoList.length;
+                console.log(isTenthVideo)
+                setCurrentVideoIndex(indrew)
+                loadMediaToSession(videoList[indrew]);
+            }
+        }
+      
+     }
+     function HandleRewindUpBtn() {
+        if(mediaSession){
+            if(isPlaying){
+                const isTenthVideo = (currentVideoIndex === 10);
+                const indrew = isTenthVideo % videoList.length;
+                
+                console.log(isTenthVideo)
+                setCurrentVideoIndex(indrew)
+                loadMediaToSession(videoList[indrew]);
+            }
+        }
+     }
 
     const loadMediaToSession = () => {
         const mediaInfo = new chrome.cast.media.MediaInfo(videoList[currentVideoIndex], 'video/mp4');
@@ -144,6 +192,6 @@ export const utilChromeCast = () => {
     return { 
         handlePowerBtn, VolumeHigh, VolumeLow, 
         ArrowBackBtn,ArrowNextBtn, VolumeMute, 
-        PlayPauseBtn, HandleRewindDownBtn //HandleRewindUpBtn
+        PlayPauseBtn,HandleRewindDownBtn,HandleRewindUpBtn,ExitBtn,ReturnBttn
      };
 };

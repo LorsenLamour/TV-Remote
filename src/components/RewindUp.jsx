@@ -2,7 +2,7 @@ import React from "react";
 import '../css/Remote.css';
 
 
-function RewindUp({handlerewup}) {
+function RewindUp({forwardBtn}) {
 
 
     let rewindup = <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
@@ -11,7 +11,7 @@ function RewindUp({handlerewup}) {
 </svg>
 
     return (
-        <div className="rewindup" onClick={handlerewup}>
+        <div className="rewindup" onClick={forwardBtn}>
             {rewindup}
         </div>
     )
