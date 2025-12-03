@@ -1,5 +1,11 @@
 Noms de l'équipe : Lorsen Lamour et Rachel Silencieux
 
+# Installation des librairies
+npm i
+# Exécution local
+npm run dev
+
+
                                               Rapport Laboratoire 1
 
 Tous les deux avons travaillé dans la branche main, tout en faisant des tâches différentes.
